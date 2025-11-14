@@ -17,7 +17,6 @@ public class Tabladesuma {
         System.out.print("Numero de la tabla de suma: ");
         int numeroasumar=entrada.nextInt();
         sumarNumeros(cantidad, numeroasumar);
-        
         entrada.close();
     }
     
