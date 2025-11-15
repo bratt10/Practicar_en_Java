@@ -14,10 +14,10 @@ public class Ejercicio1 {
             System.out.print("Ingrese el numero "+(i+1)+" : ");
             numeros[i]=entrada.nextInt();
         }
-        int mayor = numeros[0];//2
-        int segundomayor = numeros[0];//2
+        int mayor = numeros[0];
+        int segundomayor = numeros[0];
         for(int i=0;i<numeros.length;i++){
-            if(numeros[i]>mayor){//2
+            if(numeros[i]>mayor){
                 segundomayor=mayor;
                 mayor=numeros[i];
             }
